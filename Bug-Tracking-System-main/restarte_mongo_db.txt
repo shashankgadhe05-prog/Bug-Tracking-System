@@ -1,0 +1,8 @@
+# Stop MongoDB
+brew services stop mongodb-community
+
+# Start MongoDB
+brew services start mongodb-community
+
+# Check status
+brew services list
